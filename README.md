@@ -1,1 +1,1 @@
-# algo-trading-bot
+trying to create a simple algo trade bot
